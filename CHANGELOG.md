@@ -1,5 +1,12 @@
 # Unreleased
 
+# 3.0.0
+
+* Upgrade to 3.0.0 of pattern (PeerTube on AWS by FOSSonCloud, PeerTube v8.1.5)
+* Aurora PostgreSQL upgraded 15.4 -> 15.13 (causes brief downtime on stack update)
+* ElastiCache Redis upgraded 6.2 -> 7.0
+* AMI parameter renamed to `AsgAmiIdv300` (defaulted by the published template)
+
 # 2.1.0
 
 * Upgrade to 2.1.0 of OE Pattern (PeerTube 7.0.1)
