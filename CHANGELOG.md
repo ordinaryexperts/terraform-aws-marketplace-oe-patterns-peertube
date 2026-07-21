@@ -1,5 +1,10 @@
 # Unreleased
 
+# 3.1.0
+
+* Upgrade to 3.1.0 of pattern (PeerTube on AWS by FOSSonCloud, PeerTube v8.2.3)
+* Security fix: v8.1.6 fixed a SQL injection vulnerability that was actively exploited in the wild; v8.2.2/v8.2.3 include further hardening
+
 # 3.0.0
 
 * Upgrade to 3.0.0 of pattern (PeerTube on AWS by FOSSonCloud, PeerTube v8.1.5)
