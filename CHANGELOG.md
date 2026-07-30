@@ -1,5 +1,9 @@
 # Unreleased
 
+# 3.1.1
+
+* Update to PeerTube on AWS by FOSSonCloud pattern 3.1.1.
+
 # 3.1.0
 
 * Upgrade to 3.1.0 of pattern (PeerTube on AWS by FOSSonCloud, PeerTube v8.2.3)
