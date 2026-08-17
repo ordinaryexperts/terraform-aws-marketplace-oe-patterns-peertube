@@ -1,5 +1,9 @@
 # Unreleased
 
+# 3.1.2
+
+* Update to PeerTube on AWS by FOSSonCloud pattern 3.1.2 (fixes a 502-on-launch bug caused by the Redis endpoint resolving empty in the CloudFormation template).
+
 # 3.1.1
 
 * Update to PeerTube on AWS by FOSSonCloud pattern 3.1.1.
