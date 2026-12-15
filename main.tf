@@ -11,7 +11,7 @@ terraform {
 resource "aws_cloudformation_stack" "oe_patterns_peertube" {
   name = var.stack_name
 
-  template_url = "https://awsmp-cft-053155443450-1579814207723.s3.us-east-1.amazonaws.com/eb8391e2-0d29-4ddd-b427-e1d5f9d19bff/eb8391e2-0d29-4ddd-b427-e1d5f9d19bff/template.yaml"
+  template_url = "https://awsmp-cft-360312772214-1782838185296.s3.us-east-1.amazonaws.com/125f6d9e-a595-4dd8-b545-3067286b31e8/template.yaml"
 
   capabilities = ["CAPABILITY_NAMED_IAM"]
 
