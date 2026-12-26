@@ -1,5 +1,12 @@
 # Unreleased
 
+# 3.3.0
+
+* Update to PeerTube on AWS by FOSSonCloud pattern 3.3.0 (PeerTube v9.0.1; base image now Debian 13, so the default SSH user is `admin` instead of `ubuntu`).
+* The stack update replaces the EC2 instance. The data volume, database, Redis and S3 contents are kept.
+* No new or changed template parameters or outputs; no module variable changes.
+* See the pattern CHANGELOG for details: https://github.com/ordinaryexperts/aws-marketplace-oe-patterns-peertube/blob/main/CHANGELOG.md
+
 # 3.2.1
 
 * Update to PeerTube on AWS by FOSSonCloud pattern 3.2.1.
