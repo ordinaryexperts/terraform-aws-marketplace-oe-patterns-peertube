@@ -1,5 +1,12 @@
 # Unreleased
 
+# 3.2.1
+
+* Update to PeerTube on AWS by FOSSonCloud pattern 3.2.1.
+* Security fix: the PeerTube root password no longer leaks into CloudWatch logs, and the system log group now retains logs for 90 days.
+* Adds a wait for the Redis endpoint to resolve during instance startup.
+* Existing deployments should review the pattern's CHANGELOG for remediation steps (credential rotation and log cleanup): https://github.com/ordinaryexperts/aws-marketplace-oe-patterns-peertube/blob/main/CHANGELOG.md
+
 # 3.2.0
 
 * Update to PeerTube on AWS by FOSSonCloud pattern 3.2.0.
